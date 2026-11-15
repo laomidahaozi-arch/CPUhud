@@ -1,6 +1,6 @@
 {
-  "versionCode": 209,
-  "versionName": "1.71.0",
+  "versionCode": 218,
+  "versionName": "1.78.0",
   "url": "https://cdn.jsdelivr.net/gh/laomidahaOzi-arch/CPUhud@main/cpuhud.apk",
-  "notes": "线程负载：修 tid 解析"
+  "notes": "构建脚本加图标缺失提示"
 }
