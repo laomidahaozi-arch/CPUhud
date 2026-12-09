@@ -1,6 +1,6 @@
 {
-  "versionCode": 218,
-  "versionName": "1.78.0",
+  "versionCode": 222,
+  "versionName": "1.80.2",
   "url": "https://cdn.jsdelivr.net/gh/laomidahaOzi-arch/CPUhud@main/cpuhud.apk",
-  "notes": "构建脚本加图标缺失提示"
+  "notes": "本次合并 4 项：root 改常驻 shell（不再反复弹授权）· 充电功率按 30 秒均值+输入功率显示（修 120W 充电被清零）· root 下 GPU 占用/频率可读 · 首页图形化 + 悬浮窗曲线扁平化与滚动窗口 + 打开自动查更新"
 }
