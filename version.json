@@ -1,6 +1,6 @@
 {
-  "versionCode": 222,
-  "versionName": "1.80.2",
+  "versionCode": 225,
+  "versionName": "1.82.0",
   "url": "https://cdn.jsdelivr.net/gh/laomidahaOzi-arch/CPUhud@main/cpuhud.apk",
-  "notes": "本次合并 4 项：root 改常驻 shell（不再反复弹授权）· 充电功率按 30 秒均值+输入功率显示（修 120W 充电被清零）· root 下 GPU 占用/频率可读 · 首页图形化 + 悬浮窗曲线扁平化与滚动窗口 + 打开自动查更新"
+  "notes": "GPU 占用/频率进记录与曲线 · 首页图形化补 GPU 负载行 · 悬浮窗曲线扁平化/滚动窗口/可关曲线 · 去掉悬浮窗功耗线 · 单项显示紧凑贴合 · 长按拖右下角圆点调大小 · 英文界面第一批 · 打开自动查更新"
 }
