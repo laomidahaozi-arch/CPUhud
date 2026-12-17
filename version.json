@@ -1,6 +1,6 @@
 {
-  "versionCode": 225,
-  "versionName": "1.82.0",
+  "versionCode": 244,
+  "versionName": "1.89.0",
   "url": "https://cdn.jsdelivr.net/gh/laomidahaOzi-arch/CPUhud@main/cpuhud.apk",
-  "notes": "GPU 占用/频率进记录与曲线 · 首页图形化补 GPU 负载行 · 悬浮窗曲线扁平化/滚动窗口/可关曲线 · 去掉悬浮窗功耗线 · 单项显示紧凑贴合 · 长按拖右下角圆点调大小 · 英文界面第一批 · 打开自动查更新"
+  "notes": "Windows 风格悬浮窗（标题栏/缩放/最小化/关闭） · 多数据单指标小窗（可添加多个、独立拖动） · 首页 Scene 分类入口与长按自定义指标 · 配色取色盘 · 实时曲线美化 · 线程历史与历史对比 · 帧时间/卡顿/充电/校准/主屏识别修正 · 移除容器后端"
 }
